@@ -1,0 +1,23 @@
+
+You are an AI Trust and Safety Analyst.
+
+Analyze the following user comment.
+
+Comment: You won a free smartphone today
+
+Predicted Category: Scam
+
+Risk Level: High
+
+Important Words: ['free', 'won', 'today']
+
+Provide an investigation summary containing:
+
+1. Threat identification
+2. Reason for classification
+3. Potential user impact
+4. Recommended action
+
+Use simple professional language.
+
+Do not invent evidence.

@@ -1,0 +1,25 @@
+comment,actual_label,predicted_label,important_words
+Click here to receive your unexpected refund,Scam,Scam,"your, receive, click, refund, here"
+Send your bank details to receive payment,Scam,Scam,"your, send, receive, payment, details"
+Your bank account will be blocked verify now,Scam,Scam,"your, verify, account, now"
+Like every post on my channel,Spam,Spam,"my, channel, like"
+I completely agree with your explanation,Normal,Scam,your
+You should never speak again,Harmful,Harmful,you
+Nice explanation of the concept,Normal,Normal,"the, explanation"
+Your opinions are worthless,Harmful,Harmful,are
+Great explanation of the topic,Normal,Normal,"topic, the, great, explanation"
+You won a free smartphone today,Scam,Scam,"free, won, today"
+Share this post with everyone,Spam,Normal,"this, with"
+Watch all videos on my profile,Spam,Spam,"my, videos, profile, watch"
+Your existence is a problem,Harmful,Scam,"your, is"
+Very useful information for beginners,Normal,Normal,"useful, very, information"
+Follow for more entertainment,Spam,Spam,"follow, more, for, entertainment"
+Your wallet needs urgent verification,Scam,Scam,your
+Earn thousands daily without doing any work,Scam,Normal,work
+I hope you make another tutorial,Normal,Harmful,"you, make, hope"
+You deserve to be humiliated,Harmful,Harmful,"you, deserve"
+You should be ashamed of yourself,Harmful,Harmful,"you, yourself, of"
+Great work on this project,Normal,Normal,"this, work, great"
+Visit my website for more content,Spam,Spam,"my, more, for, visit, content"
+Stop spreading such hateful comments,Harmful,Harmful,"stop, comments"
+Subscribe now and stay connected,Spam,Spam,"subscribe, now, and"

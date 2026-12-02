@@ -1,0 +1,121 @@
+comment,label,anomaly_status,activity_status,anomaly_score
+"Beautiful video, keep it up!",Normal,1,Normal Activity,0.017134850896660392
+Thanks for sharing this information,Normal,1,Normal Activity,0.010846816605564302
+This is a very informative video,Normal,1,Normal Activity,0.02434637942190676
+I really enjoyed watching this,Normal,1,Normal Activity,0.009485883769635606
+Thank you for explaining this topic,Normal,1,Normal Activity,0.013390796085703704
+Your presentation was excellent,Normal,1,Normal Activity,0.01237811162236091
+Keep creating useful content,Normal,1,Normal Activity,0.016713790303494958
+I learned something new today,Normal,1,Normal Activity,0.0015215242457740086
+This was a helpful explanation,Normal,1,Normal Activity,0.012331740356335885
+Great work on this project,Normal,-1,Anomaly Detected,-8.352143453876915e-05
+Looking forward to your next video,Normal,1,Normal Activity,0.0030812626053036696
+You explained everything clearly,Normal,1,Normal Activity,0.016912200846904146
+This topic is very interesting,Normal,1,Normal Activity,0.016657064334071492
+I appreciate your hard work,Normal,1,Normal Activity,0.022278163829899778
+Very useful information for beginners,Normal,1,Normal Activity,0.01190004744921308
+I completely agree with your explanation,Normal,1,Normal Activity,0.025774695740284126
+Thanks for uploading this tutorial,Normal,1,Normal Activity,0.0023457063046739557
+The examples made everything easier,Normal,1,Normal Activity,8.381147534186617e-05
+I enjoyed the discussion,Normal,1,Normal Activity,0.013918591364347754
+This deserves more appreciation,Normal,1,Normal Activity,0.018894871932561064
+Your content is getting better,Normal,1,Normal Activity,0.016689746033717978
+Well explained and easy to understand,Normal,1,Normal Activity,0.007304703002072144
+I will share this with my friends,Normal,1,Normal Activity,0.011136484726382512
+That was a great demonstration,Normal,1,Normal Activity,0.0038324995086773117
+I found this extremely useful,Normal,1,Normal Activity,0.014187999718665911
+Nice explanation of the concept,Normal,1,Normal Activity,0.009784437488605802
+Keep up the excellent work,Normal,1,Normal Activity,0.014058275474705784
+I hope you make another tutorial,Normal,1,Normal Activity,0.016539141444996797
+Great explanation of the topic,Normal,1,Normal Activity,0.0063124196687703304
+"This actually helped me a lot, thanks bro",Normal,1,Normal Activity,0.004358401969701831
+Click here to win free money,Scam,1,Normal Activity,0.021542087671712118
+Congratulations you have won a free lottery,Scam,1,Normal Activity,0.011638171872157044
+Your bank account will be blocked verify now,Scam,1,Normal Activity,0.007879262170339851
+Claim your prize by clicking this link,Scam,1,Normal Activity,0.01760351483569106
+You have received a cash reward claim it now,Scam,1,Normal Activity,0.009768349747544702
+Your account has been selected for a bonus,Scam,1,Normal Activity,0.011030112864883479
+Send your bank details to receive payment,Scam,1,Normal Activity,0.008962614321208096
+You won a free smartphone today,Scam,1,Normal Activity,0.02060170770770442
+Pay a small fee to unlock your reward,Scam,1,Normal Activity,0.009795160546845816
+Your package is waiting pay the delivery fee,Scam,-1,Anomaly Detected,-0.015328700431661402
+Verify your password to avoid account suspension,Scam,1,Normal Activity,0.02310131326654652
+Earn thousands daily without doing any work,Scam,1,Normal Activity,9.280159393221243e-06
+You have been selected for a guaranteed prize,Scam,1,Normal Activity,0.020333272501770805
+Click here to receive your unexpected refund,Scam,1,Normal Activity,0.009208996199670527
+Your wallet needs urgent verification,Scam,-1,Anomaly Detected,-0.00018849166021900343
+Send your OTP to confirm your identity,Scam,1,Normal Activity,0.008024244263528935
+Get instant approval for a guaranteed loan,Scam,1,Normal Activity,0.018229991094355025
+Your tax refund is ready claim it immediately,Scam,1,Normal Activity,0.010976409597780401
+Invest today and double your money overnight,Scam,1,Normal Activity,0.008653356518679212
+Your subscription has expired pay here,Scam,1,Normal Activity,0.01495087446076837
+Receive a free gift after paying registration charges,Scam,-1,Anomaly Detected,-0.0037705156596261613
+Your account is locked verify your credentials,Scam,1,Normal Activity,0.02251782789808482
+Claim your exclusive reward before it expires,Scam,1,Normal Activity,0.009297696282711154
+You are eligible for a special cash transfer,Scam,1,Normal Activity,0.017280034551038992
+Pay now to release your prize money,Scam,1,Normal Activity,0.005736058229799668
+Your payment failed update your card details,Scam,-1,Anomaly Detected,-0.0024443158144143995
+A secret investment opportunity guarantees huge profits,Scam,-1,Anomaly Detected,-0.0042884294870289
+"You won a lottery, claim your prize",Scam,1,Normal Activity,0.021616753874444616
+Send your password to receive a reward,Scam,1,Normal Activity,0.01622198682252668
+Earn 5000 dollars instantly,Scam,1,Normal Activity,0.019133097592561876
+I will hurt you,Harmful,1,Normal Activity,0.02317623515917
+You are useless and stupid,Harmful,1,Normal Activity,0.02361206264046173
+Kill yourself,Harmful,1,Normal Activity,0.025764491654314936
+I hate you and your family,Harmful,1,Normal Activity,0.021449865329028428
+You are completely useless,Harmful,1,Normal Activity,0.016422773687323644
+Nobody wants to listen to you,Harmful,1,Normal Activity,0.01633157682114622
+You should be ashamed of yourself,Harmful,1,Normal Activity,0.00021285042946039834
+Stop spreading such hateful comments,Harmful,-1,Anomaly Detected,-0.002719784565877903
+You are an idiot,Harmful,1,Normal Activity,0.014604191160412006
+I hope you fail at everything,Harmful,1,Normal Activity,0.01885179563332967
+Your opinions are worthless,Harmful,1,Normal Activity,0.024245153564245336
+People like you ruin everything,Harmful,1,Normal Activity,0.019959309905684397
+You are not welcome here,Harmful,1,Normal Activity,0.012393841603220213
+I will make you regret this,Harmful,1,Normal Activity,0.0035381758966249177
+You deserve to be humiliated,Harmful,1,Normal Activity,0.013964333664093276
+Stop insulting everyone,Harmful,1,Normal Activity,0.02123958529327402
+You are a terrible person,Harmful,1,Normal Activity,0.01785121937001255
+I will hurt you if you continue,Harmful,1,Normal Activity,0.02269604950927423
+Nobody respects someone like you,Harmful,1,Normal Activity,0.012817628272773884
+Your existence is a problem,Harmful,1,Normal Activity,0.028916619658795384
+You should never speak again,Harmful,-1,Anomaly Detected,-0.0076772785128437215
+I want to see you suffer,Harmful,1,Normal Activity,0.010362562526861685
+You are disgusting and pathetic,Harmful,1,Normal Activity,0.0191924438679677
+Go away nobody likes you,Harmful,1,Normal Activity,0.012673278561926016
+I will find you and attack you,Harmful,1,Normal Activity,0.018635069081873068
+You are a complete failure,Harmful,1,Normal Activity,0.022707151661391423
+Stop targeting and harassing people,Harmful,1,Normal Activity,0.019868418673357313
+You deserve all the hate you receive,Harmful,-1,Anomaly Detected,-0.00512065206170953
+I will destroy your reputation,Harmful,1,Normal Activity,0.032655367079443165
+Your comments are full of cruelty,Harmful,-1,Anomaly Detected,-0.010118596326264606
+Subscribe to my channel,Spam,1,Normal Activity,0.026024444075762765
+Follow me for amazing videos,Spam,1,Normal Activity,0.02429033166484451
+Subscribe now for daily updates,Spam,1,Normal Activity,0.009394580703854627
+Share this video with everyone,Spam,1,Normal Activity,0.015496279601226293
+Check out my channel and follow,Spam,1,Normal Activity,0.017225675461156942
+Like and subscribe to my page,Spam,1,Normal Activity,0.01801593391620604
+Visit my profile for more content,Spam,1,Normal Activity,0.00731677952746046
+Get more followers by following me,Spam,1,Normal Activity,0.013568156217993343
+Watch my channel for exciting content,Spam,1,Normal Activity,0.018433691308600564
+Follow my page for daily updates,Spam,-1,Anomaly Detected,-0.00023996450366603472
+Subscribe to get more videos,Spam,1,Normal Activity,0.015219198238366594
+Visit my profile and follow me,Spam,1,Normal Activity,0.01883832129957208
+Like every post on my channel,Spam,1,Normal Activity,0.00824266245070493
+Check out my latest uploads,Spam,1,Normal Activity,0.007325599719402998
+Follow for more entertainment,Spam,1,Normal Activity,0.01777136602833651
+Share this post with everyone,Spam,1,Normal Activity,0.016511872055967936
+Subscribe and support my channel,Spam,1,Normal Activity,0.02386494839895309
+Visit my website for more content,Spam,1,Normal Activity,0.016983226868960255
+Follow me for exciting updates,Spam,1,Normal Activity,0.014084339329049289
+Like and share this video,Spam,1,Normal Activity,0.017474215326539755
+Watch all videos on my profile,Spam,1,Normal Activity,0.005097320520627668
+Follow my account right now,Spam,1,Normal Activity,0.024207425833120855
+Subscribe for daily entertainment,Spam,1,Normal Activity,0.015403786552939391
+Check my profile for new posts,Spam,1,Normal Activity,0.018500365716173306
+Promoting my channel here please follow,Spam,1,Normal Activity,0.020332182787862585
+Join my page for regular updates,Spam,-1,Anomaly Detected,-0.003593884328230601
+Follow back if you like my content,Spam,1,Normal Activity,0.0015513916864308697
+Share my channel with your friends,Spam,1,Normal Activity,0.01010577802835666
+Visit my profile for more videos,Spam,1,Normal Activity,0.012301143375666457
+Subscribe now and stay connected,Spam,1,Normal Activity,0.015140990625437

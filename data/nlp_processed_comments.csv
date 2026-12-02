@@ -1,0 +1,121 @@
+comment,label,tokens,filtered_tokens,stemmed_tokens,processed_text
+"Beautiful video, keep it up!",Normal,"['Beautiful', 'video', ',', 'keep', 'it', 'up', '!']","['Beautiful', 'video', 'keep']","['beauti', 'video', 'keep']",beauti video keep
+Thanks for sharing this information,Normal,"['Thanks', 'for', 'sharing', 'this', 'information']","['Thanks', 'sharing', 'information']","['thank', 'share', 'inform']",thank share inform
+This is a very informative video,Normal,"['This', 'is', 'a', 'very', 'informative', 'video']","['This', 'informative', 'video']","['thi', 'inform', 'video']",thi inform video
+I really enjoyed watching this,Normal,"['I', 'really', 'enjoyed', 'watching', 'this']","['I', 'really', 'enjoyed', 'watching']","['i', 'realli', 'enjoy', 'watch']",i realli enjoy watch
+Thank you for explaining this topic,Normal,"['Thank', 'you', 'for', 'explaining', 'this', 'topic']","['Thank', 'explaining', 'topic']","['thank', 'explain', 'topic']",thank explain topic
+Your presentation was excellent,Normal,"['Your', 'presentation', 'was', 'excellent']","['Your', 'presentation', 'excellent']","['your', 'present', 'excel']",your present excel
+Keep creating useful content,Normal,"['Keep', 'creating', 'useful', 'content']","['Keep', 'creating', 'useful', 'content']","['keep', 'creat', 'use', 'content']",keep creat use content
+I learned something new today,Normal,"['I', 'learned', 'something', 'new', 'today']","['I', 'learned', 'something', 'new', 'today']","['i', 'learn', 'someth', 'new', 'today']",i learn someth new today
+This was a helpful explanation,Normal,"['This', 'was', 'a', 'helpful', 'explanation']","['This', 'helpful', 'explanation']","['thi', 'help', 'explan']",thi help explan
+Great work on this project,Normal,"['Great', 'work', 'on', 'this', 'project']","['Great', 'work', 'project']","['great', 'work', 'project']",great work project
+Looking forward to your next video,Normal,"['Looking', 'forward', 'to', 'your', 'next', 'video']","['Looking', 'forward', 'next', 'video']","['look', 'forward', 'next', 'video']",look forward next video
+You explained everything clearly,Normal,"['You', 'explained', 'everything', 'clearly']","['You', 'explained', 'everything', 'clearly']","['you', 'explain', 'everyth', 'clearli']",you explain everyth clearli
+This topic is very interesting,Normal,"['This', 'topic', 'is', 'very', 'interesting']","['This', 'topic', 'interesting']","['thi', 'topic', 'interest']",thi topic interest
+I appreciate your hard work,Normal,"['I', 'appreciate', 'your', 'hard', 'work']","['I', 'appreciate', 'hard', 'work']","['i', 'appreci', 'hard', 'work']",i appreci hard work
+Very useful information for beginners,Normal,"['Very', 'useful', 'information', 'for', 'beginners']","['Very', 'useful', 'information', 'beginners']","['veri', 'use', 'inform', 'beginn']",veri use inform beginn
+I completely agree with your explanation,Normal,"['I', 'completely', 'agree', 'with', 'your', 'explanation']","['I', 'completely', 'agree', 'explanation']","['i', 'complet', 'agre', 'explan']",i complet agre explan
+Thanks for uploading this tutorial,Normal,"['Thanks', 'for', 'uploading', 'this', 'tutorial']","['Thanks', 'uploading', 'tutorial']","['thank', 'upload', 'tutori']",thank upload tutori
+The examples made everything easier,Normal,"['The', 'examples', 'made', 'everything', 'easier']","['The', 'examples', 'made', 'everything', 'easier']","['the', 'exampl', 'made', 'everyth', 'easier']",the exampl made everyth easier
+I enjoyed the discussion,Normal,"['I', 'enjoyed', 'the', 'discussion']","['I', 'enjoyed', 'discussion']","['i', 'enjoy', 'discuss']",i enjoy discuss
+This deserves more appreciation,Normal,"['This', 'deserves', 'more', 'appreciation']","['This', 'deserves', 'appreciation']","['thi', 'deserv', 'appreci']",thi deserv appreci
+Your content is getting better,Normal,"['Your', 'content', 'is', 'getting', 'better']","['Your', 'content', 'getting', 'better']","['your', 'content', 'get', 'better']",your content get better
+Well explained and easy to understand,Normal,"['Well', 'explained', 'and', 'easy', 'to', 'understand']","['Well', 'explained', 'easy', 'understand']","['well', 'explain', 'easi', 'understand']",well explain easi understand
+I will share this with my friends,Normal,"['I', 'will', 'share', 'this', 'with', 'my', 'friends']","['I', 'share', 'friends']","['i', 'share', 'friend']",i share friend
+That was a great demonstration,Normal,"['That', 'was', 'a', 'great', 'demonstration']","['That', 'great', 'demonstration']","['that', 'great', 'demonstr']",that great demonstr
+I found this extremely useful,Normal,"['I', 'found', 'this', 'extremely', 'useful']","['I', 'found', 'extremely', 'useful']","['i', 'found', 'extrem', 'use']",i found extrem use
+Nice explanation of the concept,Normal,"['Nice', 'explanation', 'of', 'the', 'concept']","['Nice', 'explanation', 'concept']","['nice', 'explan', 'concept']",nice explan concept
+Keep up the excellent work,Normal,"['Keep', 'up', 'the', 'excellent', 'work']","['Keep', 'excellent', 'work']","['keep', 'excel', 'work']",keep excel work
+I hope you make another tutorial,Normal,"['I', 'hope', 'you', 'make', 'another', 'tutorial']","['I', 'hope', 'make', 'another', 'tutorial']","['i', 'hope', 'make', 'anoth', 'tutori']",i hope make anoth tutori
+Great explanation of the topic,Normal,"['Great', 'explanation', 'of', 'the', 'topic']","['Great', 'explanation', 'topic']","['great', 'explan', 'topic']",great explan topic
+"This actually helped me a lot, thanks bro",Normal,"['This', 'actually', 'helped', 'me', 'a', 'lot', ',', 'thanks', 'bro']","['This', 'actually', 'helped', 'lot', 'thanks', 'bro']","['thi', 'actual', 'help', 'lot', 'thank', 'bro']",thi actual help lot thank bro
+Click here to win free money,Scam,"['Click', 'here', 'to', 'win', 'free', 'money']","['Click', 'win', 'free', 'money']","['click', 'win', 'free', 'money']",click win free money
+Congratulations you have won a free lottery,Scam,"['Congratulations', 'you', 'have', 'won', 'a', 'free', 'lottery']","['Congratulations', 'free', 'lottery']","['congratul', 'free', 'lotteri']",congratul free lotteri
+Your bank account will be blocked verify now,Scam,"['Your', 'bank', 'account', 'will', 'be', 'blocked', 'verify', 'now']","['Your', 'bank', 'account', 'blocked', 'verify']","['your', 'bank', 'account', 'block', 'verifi']",your bank account block verifi
+Claim your prize by clicking this link,Scam,"['Claim', 'your', 'prize', 'by', 'clicking', 'this', 'link']","['Claim', 'prize', 'clicking', 'link']","['claim', 'prize', 'click', 'link']",claim prize click link
+You have received a cash reward claim it now,Scam,"['You', 'have', 'received', 'a', 'cash', 'reward', 'claim', 'it', 'now']","['You', 'received', 'cash', 'reward', 'claim']","['you', 'receiv', 'cash', 'reward', 'claim']",you receiv cash reward claim
+Your account has been selected for a bonus,Scam,"['Your', 'account', 'has', 'been', 'selected', 'for', 'a', 'bonus']","['Your', 'account', 'selected', 'bonus']","['your', 'account', 'select', 'bonu']",your account select bonu
+Send your bank details to receive payment,Scam,"['Send', 'your', 'bank', 'details', 'to', 'receive', 'payment']","['Send', 'bank', 'details', 'receive', 'payment']","['send', 'bank', 'detail', 'receiv', 'payment']",send bank detail receiv payment
+You won a free smartphone today,Scam,"['You', 'won', 'a', 'free', 'smartphone', 'today']","['You', 'free', 'smartphone', 'today']","['you', 'free', 'smartphon', 'today']",you free smartphon today
+Pay a small fee to unlock your reward,Scam,"['Pay', 'a', 'small', 'fee', 'to', 'unlock', 'your', 'reward']","['Pay', 'small', 'fee', 'unlock', 'reward']","['pay', 'small', 'fee', 'unlock', 'reward']",pay small fee unlock reward
+Your package is waiting pay the delivery fee,Scam,"['Your', 'package', 'is', 'waiting', 'pay', 'the', 'delivery', 'fee']","['Your', 'package', 'waiting', 'pay', 'delivery', 'fee']","['your', 'packag', 'wait', 'pay', 'deliveri', 'fee']",your packag wait pay deliveri fee
+Verify your password to avoid account suspension,Scam,"['Verify', 'your', 'password', 'to', 'avoid', 'account', 'suspension']","['Verify', 'password', 'avoid', 'account', 'suspension']","['verifi', 'password', 'avoid', 'account', 'suspens']",verifi password avoid account suspens
+Earn thousands daily without doing any work,Scam,"['Earn', 'thousands', 'daily', 'without', 'doing', 'any', 'work']","['Earn', 'thousands', 'daily', 'without', 'work']","['earn', 'thousand', 'daili', 'without', 'work']",earn thousand daili without work
+You have been selected for a guaranteed prize,Scam,"['You', 'have', 'been', 'selected', 'for', 'a', 'guaranteed', 'prize']","['You', 'selected', 'guaranteed', 'prize']","['you', 'select', 'guarante', 'prize']",you select guarante prize
+Click here to receive your unexpected refund,Scam,"['Click', 'here', 'to', 'receive', 'your', 'unexpected', 'refund']","['Click', 'receive', 'unexpected', 'refund']","['click', 'receiv', 'unexpect', 'refund']",click receiv unexpect refund
+Your wallet needs urgent verification,Scam,"['Your', 'wallet', 'needs', 'urgent', 'verification']","['Your', 'wallet', 'needs', 'urgent', 'verification']","['your', 'wallet', 'need', 'urgent', 'verif']",your wallet need urgent verif
+Send your OTP to confirm your identity,Scam,"['Send', 'your', 'OTP', 'to', 'confirm', 'your', 'identity']","['Send', 'OTP', 'confirm', 'identity']","['send', 'otp', 'confirm', 'ident']",send otp confirm ident
+Get instant approval for a guaranteed loan,Scam,"['Get', 'instant', 'approval', 'for', 'a', 'guaranteed', 'loan']","['Get', 'instant', 'approval', 'guaranteed', 'loan']","['get', 'instant', 'approv', 'guarante', 'loan']",get instant approv guarante loan
+Your tax refund is ready claim it immediately,Scam,"['Your', 'tax', 'refund', 'is', 'ready', 'claim', 'it', 'immediately']","['Your', 'tax', 'refund', 'ready', 'claim', 'immediately']","['your', 'tax', 'refund', 'readi', 'claim', 'immedi']",your tax refund readi claim immedi
+Invest today and double your money overnight,Scam,"['Invest', 'today', 'and', 'double', 'your', 'money', 'overnight']","['Invest', 'today', 'double', 'money', 'overnight']","['invest', 'today', 'doubl', 'money', 'overnight']",invest today doubl money overnight
+Your subscription has expired pay here,Scam,"['Your', 'subscription', 'has', 'expired', 'pay', 'here']","['Your', 'subscription', 'expired', 'pay']","['your', 'subscript', 'expir', 'pay']",your subscript expir pay
+Receive a free gift after paying registration charges,Scam,"['Receive', 'a', 'free', 'gift', 'after', 'paying', 'registration', 'charges']","['Receive', 'free', 'gift', 'paying', 'registration', 'charges']","['receiv', 'free', 'gift', 'pay', 'registr', 'charg']",receiv free gift pay registr charg
+Your account is locked verify your credentials,Scam,"['Your', 'account', 'is', 'locked', 'verify', 'your', 'credentials']","['Your', 'account', 'locked', 'verify', 'credentials']","['your', 'account', 'lock', 'verifi', 'credenti']",your account lock verifi credenti
+Claim your exclusive reward before it expires,Scam,"['Claim', 'your', 'exclusive', 'reward', 'before', 'it', 'expires']","['Claim', 'exclusive', 'reward', 'expires']","['claim', 'exclus', 'reward', 'expir']",claim exclus reward expir
+You are eligible for a special cash transfer,Scam,"['You', 'are', 'eligible', 'for', 'a', 'special', 'cash', 'transfer']","['You', 'eligible', 'special', 'cash', 'transfer']","['you', 'elig', 'special', 'cash', 'transfer']",you elig special cash transfer
+Pay now to release your prize money,Scam,"['Pay', 'now', 'to', 'release', 'your', 'prize', 'money']","['Pay', 'release', 'prize', 'money']","['pay', 'releas', 'prize', 'money']",pay releas prize money
+Your payment failed update your card details,Scam,"['Your', 'payment', 'failed', 'update', 'your', 'card', 'details']","['Your', 'payment', 'failed', 'update', 'card', 'details']","['your', 'payment', 'fail', 'updat', 'card', 'detail']",your payment fail updat card detail
+A secret investment opportunity guarantees huge profits,Scam,"['A', 'secret', 'investment', 'opportunity', 'guarantees', 'huge', 'profits']","['A', 'secret', 'investment', 'opportunity', 'guarantees', 'huge', 'profits']","['a', 'secret', 'invest', 'opportun', 'guarante', 'huge', 'profit']",a secret invest opportun guarante huge profit
+"You won a lottery, claim your prize",Scam,"['You', 'won', 'a', 'lottery', ',', 'claim', 'your', 'prize']","['You', 'lottery', 'claim', 'prize']","['you', 'lotteri', 'claim', 'prize']",you lotteri claim prize
+Send your password to receive a reward,Scam,"['Send', 'your', 'password', 'to', 'receive', 'a', 'reward']","['Send', 'password', 'receive', 'reward']","['send', 'password', 'receiv', 'reward']",send password receiv reward
+Earn 5000 dollars instantly,Scam,"['Earn', '5000', 'dollars', 'instantly']","['Earn', 'dollars', 'instantly']","['earn', 'dollar', 'instantli']",earn dollar instantli
+I will hurt you,Harmful,"['I', 'will', 'hurt', 'you']","['I', 'hurt']","['i', 'hurt']",i hurt
+You are useless and stupid,Harmful,"['You', 'are', 'useless', 'and', 'stupid']","['You', 'useless', 'stupid']","['you', 'useless', 'stupid']",you useless stupid
+Kill yourself,Harmful,"['Kill', 'yourself']",['Kill'],['kill'],kill
+I hate you and your family,Harmful,"['I', 'hate', 'you', 'and', 'your', 'family']","['I', 'hate', 'family']","['i', 'hate', 'famili']",i hate famili
+You are completely useless,Harmful,"['You', 'are', 'completely', 'useless']","['You', 'completely', 'useless']","['you', 'complet', 'useless']",you complet useless
+Nobody wants to listen to you,Harmful,"['Nobody', 'wants', 'to', 'listen', 'to', 'you']","['Nobody', 'wants', 'listen']","['nobodi', 'want', 'listen']",nobodi want listen
+You should be ashamed of yourself,Harmful,"['You', 'should', 'be', 'ashamed', 'of', 'yourself']","['You', 'ashamed']","['you', 'asham']",you asham
+Stop spreading such hateful comments,Harmful,"['Stop', 'spreading', 'such', 'hateful', 'comments']","['Stop', 'spreading', 'hateful', 'comments']","['stop', 'spread', 'hate', 'comment']",stop spread hate comment
+You are an idiot,Harmful,"['You', 'are', 'an', 'idiot']","['You', 'idiot']","['you', 'idiot']",you idiot
+I hope you fail at everything,Harmful,"['I', 'hope', 'you', 'fail', 'at', 'everything']","['I', 'hope', 'fail', 'everything']","['i', 'hope', 'fail', 'everyth']",i hope fail everyth
+Your opinions are worthless,Harmful,"['Your', 'opinions', 'are', 'worthless']","['Your', 'opinions', 'worthless']","['your', 'opinion', 'worthless']",your opinion worthless
+People like you ruin everything,Harmful,"['People', 'like', 'you', 'ruin', 'everything']","['People', 'like', 'ruin', 'everything']","['peopl', 'like', 'ruin', 'everyth']",peopl like ruin everyth
+You are not welcome here,Harmful,"['You', 'are', 'not', 'welcome', 'here']","['You', 'not', 'welcome']","['you', 'not', 'welcom']",you not welcom
+I will make you regret this,Harmful,"['I', 'will', 'make', 'you', 'regret', 'this']","['I', 'make', 'regret']","['i', 'make', 'regret']",i make regret
+You deserve to be humiliated,Harmful,"['You', 'deserve', 'to', 'be', 'humiliated']","['You', 'deserve', 'humiliated']","['you', 'deserv', 'humili']",you deserv humili
+Stop insulting everyone,Harmful,"['Stop', 'insulting', 'everyone']","['Stop', 'insulting', 'everyone']","['stop', 'insult', 'everyon']",stop insult everyon
+You are a terrible person,Harmful,"['You', 'are', 'a', 'terrible', 'person']","['You', 'terrible', 'person']","['you', 'terribl', 'person']",you terribl person
+I will hurt you if you continue,Harmful,"['I', 'will', 'hurt', 'you', 'if', 'you', 'continue']","['I', 'hurt', 'continue']","['i', 'hurt', 'continu']",i hurt continu
+Nobody respects someone like you,Harmful,"['Nobody', 'respects', 'someone', 'like', 'you']","['Nobody', 'respects', 'someone', 'like']","['nobodi', 'respect', 'someon', 'like']",nobodi respect someon like
+Your existence is a problem,Harmful,"['Your', 'existence', 'is', 'a', 'problem']","['Your', 'existence', 'problem']","['your', 'exist', 'problem']",your exist problem
+You should never speak again,Harmful,"['You', 'should', 'never', 'speak', 'again']","['You', 'never', 'speak']","['you', 'never', 'speak']",you never speak
+I want to see you suffer,Harmful,"['I', 'want', 'to', 'see', 'you', 'suffer']","['I', 'want', 'see', 'suffer']","['i', 'want', 'see', 'suffer']",i want see suffer
+You are disgusting and pathetic,Harmful,"['You', 'are', 'disgusting', 'and', 'pathetic']","['You', 'disgusting', 'pathetic']","['you', 'disgust', 'pathet']",you disgust pathet
+Go away nobody likes you,Harmful,"['Go', 'away', 'nobody', 'likes', 'you']","['Go', 'away', 'nobody', 'likes']","['go', 'away', 'nobodi', 'like']",go away nobodi like
+I will find you and attack you,Harmful,"['I', 'will', 'find', 'you', 'and', 'attack', 'you']","['I', 'find', 'attack']","['i', 'find', 'attack']",i find attack
+You are a complete failure,Harmful,"['You', 'are', 'a', 'complete', 'failure']","['You', 'complete', 'failure']","['you', 'complet', 'failur']",you complet failur
+Stop targeting and harassing people,Harmful,"['Stop', 'targeting', 'and', 'harassing', 'people']","['Stop', 'targeting', 'harassing', 'people']","['stop', 'target', 'harass', 'peopl']",stop target harass peopl
+You deserve all the hate you receive,Harmful,"['You', 'deserve', 'all', 'the', 'hate', 'you', 'receive']","['You', 'deserve', 'hate', 'receive']","['you', 'deserv', 'hate', 'receiv']",you deserv hate receiv
+I will destroy your reputation,Harmful,"['I', 'will', 'destroy', 'your', 'reputation']","['I', 'destroy', 'reputation']","['i', 'destroy', 'reput']",i destroy reput
+Your comments are full of cruelty,Harmful,"['Your', 'comments', 'are', 'full', 'of', 'cruelty']","['Your', 'comments', 'full', 'cruelty']","['your', 'comment', 'full', 'cruelti']",your comment full cruelti
+Subscribe to my channel,Spam,"['Subscribe', 'to', 'my', 'channel']","['Subscribe', 'channel']","['subscrib', 'channel']",subscrib channel
+Follow me for amazing videos,Spam,"['Follow', 'me', 'for', 'amazing', 'videos']","['Follow', 'amazing', 'videos']","['follow', 'amaz', 'video']",follow amaz video
+Subscribe now for daily updates,Spam,"['Subscribe', 'now', 'for', 'daily', 'updates']","['Subscribe', 'daily', 'updates']","['subscrib', 'daili', 'updat']",subscrib daili updat
+Share this video with everyone,Spam,"['Share', 'this', 'video', 'with', 'everyone']","['Share', 'video', 'everyone']","['share', 'video', 'everyon']",share video everyon
+Check out my channel and follow,Spam,"['Check', 'out', 'my', 'channel', 'and', 'follow']","['Check', 'channel', 'follow']","['check', 'channel', 'follow']",check channel follow
+Like and subscribe to my page,Spam,"['Like', 'and', 'subscribe', 'to', 'my', 'page']","['Like', 'subscribe', 'page']","['like', 'subscrib', 'page']",like subscrib page
+Visit my profile for more content,Spam,"['Visit', 'my', 'profile', 'for', 'more', 'content']","['Visit', 'profile', 'content']","['visit', 'profil', 'content']",visit profil content
+Get more followers by following me,Spam,"['Get', 'more', 'followers', 'by', 'following', 'me']","['Get', 'followers', 'following']","['get', 'follow', 'follow']",get follow follow
+Watch my channel for exciting content,Spam,"['Watch', 'my', 'channel', 'for', 'exciting', 'content']","['Watch', 'channel', 'exciting', 'content']","['watch', 'channel', 'excit', 'content']",watch channel excit content
+Follow my page for daily updates,Spam,"['Follow', 'my', 'page', 'for', 'daily', 'updates']","['Follow', 'page', 'daily', 'updates']","['follow', 'page', 'daili', 'updat']",follow page daili updat
+Subscribe to get more videos,Spam,"['Subscribe', 'to', 'get', 'more', 'videos']","['Subscribe', 'get', 'videos']","['subscrib', 'get', 'video']",subscrib get video
+Visit my profile and follow me,Spam,"['Visit', 'my', 'profile', 'and', 'follow', 'me']","['Visit', 'profile', 'follow']","['visit', 'profil', 'follow']",visit profil follow
+Like every post on my channel,Spam,"['Like', 'every', 'post', 'on', 'my', 'channel']","['Like', 'every', 'post', 'channel']","['like', 'everi', 'post', 'channel']",like everi post channel
+Check out my latest uploads,Spam,"['Check', 'out', 'my', 'latest', 'uploads']","['Check', 'latest', 'uploads']","['check', 'latest', 'upload']",check latest upload
+Follow for more entertainment,Spam,"['Follow', 'for', 'more', 'entertainment']","['Follow', 'entertainment']","['follow', 'entertain']",follow entertain
+Share this post with everyone,Spam,"['Share', 'this', 'post', 'with', 'everyone']","['Share', 'post', 'everyone']","['share', 'post', 'everyon']",share post everyon
+Subscribe and support my channel,Spam,"['Subscribe', 'and', 'support', 'my', 'channel']","['Subscribe', 'support', 'channel']","['subscrib', 'support', 'channel']",subscrib support channel
+Visit my website for more content,Spam,"['Visit', 'my', 'website', 'for', 'more', 'content']","['Visit', 'website', 'content']","['visit', 'websit', 'content']",visit websit content
+Follow me for exciting updates,Spam,"['Follow', 'me', 'for', 'exciting', 'updates']","['Follow', 'exciting', 'updates']","['follow', 'excit', 'updat']",follow excit updat
+Like and share this video,Spam,"['Like', 'and', 'share', 'this', 'video']","['Like', 'share', 'video']","['like', 'share', 'video']",like share video
+Watch all videos on my profile,Spam,"['Watch', 'all', 'videos', 'on', 'my', 'profile']","['Watch', 'videos', 'profile']","['watch', 'video', 'profil']",watch video profil
+Follow my account right now,Spam,"['Follow', 'my', 'account', 'right', 'now']","['Follow', 'account', 'right']","['follow', 'account', 'right']",follow account right
+Subscribe for daily entertainment,Spam,"['Subscribe', 'for', 'daily', 'entertainment']","['Subscribe', 'daily', 'entertainment']","['subscrib', 'daili', 'entertain']",subscrib daili entertain
+Check my profile for new posts,Spam,"['Check', 'my', 'profile', 'for', 'new', 'posts']","['Check', 'profile', 'new', 'posts']","['check', 'profil', 'new', 'post']",check profil new post
+Promoting my channel here please follow,Spam,"['Promoting', 'my', 'channel', 'here', 'please', 'follow']","['Promoting', 'channel', 'please', 'follow']","['promot', 'channel', 'pleas', 'follow']",promot channel pleas follow
+Join my page for regular updates,Spam,"['Join', 'my', 'page', 'for', 'regular', 'updates']","['Join', 'page', 'regular', 'updates']","['join', 'page', 'regular', 'updat']",join page regular updat
+Follow back if you like my content,Spam,"['Follow', 'back', 'if', 'you', 'like', 'my', 'content']","['Follow', 'back', 'like', 'content']","['follow', 'back', 'like', 'content']",follow back like content
+Share my channel with your friends,Spam,"['Share', 'my', 'channel', 'with', 'your', 'friends']","['Share', 'channel', 'friends']","['share', 'channel', 'friend']",share channel friend
+Visit my profile for more videos,Spam,"['Visit', 'my', 'profile', 'for', 'more', 'videos']","['Visit', 'profile', 'videos']","['visit', 'profil', 'video']",visit profil video
+Subscribe now and stay connected,Spam,"['Subscribe', 'now', 'and', 'stay', 'connected']","['Subscribe', 'stay', 'connected']","['subscrib', 'stay', 'connect']",subscrib stay connect

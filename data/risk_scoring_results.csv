@@ -1,0 +1,25 @@
+comment,actual_label,predicted_label,risk_score,risk_level
+Click here to receive your unexpected refund,Scam,Scam,64.52,High
+Send your bank details to receive payment,Scam,Scam,64.07,High
+Your bank account will be blocked verify now,Scam,Scam,64.4,High
+Like every post on my channel,Spam,Spam,46.77,Medium
+I completely agree with your explanation,Normal,Scam,53.13,High
+You should never speak again,Harmful,Harmful,87.5,Critical
+Nice explanation of the concept,Normal,Normal,48.17,Medium
+Your opinions are worthless,Harmful,Harmful,73.21,High
+Great explanation of the topic,Normal,Normal,41.7,Medium
+You won a free smartphone today,Scam,Scam,64.13,High
+Share this post with everyone,Spam,Normal,42.72,Medium
+Watch all videos on my profile,Spam,Spam,49.48,Medium
+Your existence is a problem,Harmful,Scam,56.67,High
+Very useful information for beginners,Normal,Normal,38.79,Medium
+Follow for more entertainment,Spam,Spam,45.83,Medium
+Your wallet needs urgent verification,Scam,Scam,66.57,High
+Earn thousands daily without doing any work,Scam,Normal,48.88,Medium
+I hope you make another tutorial,Normal,Harmful,65.92,High
+You deserve to be humiliated,Harmful,Harmful,70.68,High
+You should be ashamed of yourself,Harmful,Harmful,73.04,High
+Great work on this project,Normal,Normal,30.56,Medium
+Visit my website for more content,Spam,Spam,42.35,Medium
+Stop spreading such hateful comments,Harmful,Harmful,63.17,High
+Subscribe now and stay connected,Spam,Spam,52.28,High

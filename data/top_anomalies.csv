@@ -1,0 +1,11 @@
+comment,label,anomaly_status,activity_status,anomaly_score,rank
+Your package is waiting pay the delivery fee,Scam,-1,Anomaly Detected,-0.015328700431661402,1
+Your comments are full of cruelty,Harmful,-1,Anomaly Detected,-0.010118596326264606,2
+You should never speak again,Harmful,-1,Anomaly Detected,-0.0076772785128437215,3
+You deserve all the hate you receive,Harmful,-1,Anomaly Detected,-0.00512065206170953,4
+A secret investment opportunity guarantees huge profits,Scam,-1,Anomaly Detected,-0.0042884294870289,5
+Receive a free gift after paying registration charges,Scam,-1,Anomaly Detected,-0.0037705156596261613,6
+Join my page for regular updates,Spam,-1,Anomaly Detected,-0.003593884328230601,7
+Stop spreading such hateful comments,Harmful,-1,Anomaly Detected,-0.002719784565877903,8
+Your payment failed update your card details,Scam,-1,Anomaly Detected,-0.0024443158144143995,9
+Follow my page for daily updates,Spam,-1,Anomaly Detected,-0.00023996450366603472,10

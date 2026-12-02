@@ -1,425 +1,373 @@
 # AI-Powered Trust & Safety Enforcement Intelligence Platform
 
-## 1.Project Overview
+## 1. Project Overview
 
-This project focuses on identifying and analysing potentially unsafe content using machine learning.
+This project focuses on identifying and analysing potentially unsafe online content using machine learning.
 
-I built this project to understand how machine learning can support Trust & Safety teams in detecting suspicious online comments and prioritising them for investigation.
+I built this project to explore how machine learning can support Trust & Safety teams in detecting suspicious comments, assessing their potential risk and prioritising cases for investigation.
 
-The system analyses text and classifies it into four categories: Normal, Scam, Spam and Harmful. It also calculates a risk score and assigns a risk level to each comment.
+The system analyses text and classifies comments into four categories: Normal, Spam, Scam and Harmful. It also assigns a risk score and risk level to help identify content that may require further review.
 
-To make the results easier to review, I integrated the machine learning model with a FastAPI backend, a Streamlit dashboard and an SQLite database. This allows investigation cases to be stored, reviewed, updated and documented with analyst notes.
+To make the results easier to manage, I integrated the machine learning model with a FastAPI backend, a Streamlit dashboard and an SQLite database. The application allows investigation cases to be stored, reviewed, updated and documented with analyst notes.
 
-## 2.Badges, Live Demo & Screenshots
+## 2. Technologies Used
 
-## Project Badges
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Pandas | Data handling and analysis |
+| Scikit-learn | Machine learning and anomaly detection |
+| TF-IDF | Converting text into numerical features |
+| Logistic Regression / Multinomial Naive Bayes | Text classification |
+| Isolation Forest | Detecting unusual patterns |
+| FastAPI | Building the backend API |
+| Requests | Connecting the dashboard with the API |
+| Streamlit | Creating the interactive dashboard |
+| Plotly | Data visualisation and charts |
+| SQLite | Storing investigation cases and analyst notes |
+| Git & GitHub | Version control and project hosting |
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-scikit--learn-orange)
-![FastAPI](https://img.shields.io/badge/API-FastAPI-green)
-![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-red)
-![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
-![GitHub](https://img.shields.io/badge/Version%20Control-GitHub-black)
+## 3. Key Features
 
-### Live Demo
+- **Text Classification:** Classifies comments into Normal, Spam, Scam and Harmful categories using machine learning.
+- **Risk Scoring:** Assigns a numerical risk score and risk level to each comment.
+- **Anomaly Detection:** Uses Isolation Forest to identify unusual patterns in comments.
+- **Live Comment Analysis:** Allows users to submit comments through the dashboard and view analysis results from the API.
+- **Investigation Management:** Stores detected cases in an SQLite database for further review.
+- **Case Status Updates:** Allows analysts to update investigation statuses, such as Open, Under Review and Closed.
+- **Analyst Notes:** Supports adding and viewing notes for individual investigation cases.
+- **Search and Filtering:** Helps users find cases by keyword, risk level and investigation status.
+- **Risk Analysis Dashboard:** Displays charts and summary statistics to make investigation results easier to understand.
+- **API Integration:** Connects the machine learning model, backend API and dashboard through FastAPI.
 
-The application currently runs locally.
+## 4. System Architecture & Workflow
 
-- FastAPI API: http://127.0.0.1:8000
-- API Documentation: http://127.0.0.1:8000/docs
-- Streamlit Dashboard: http://localhost:8501
+The application follows a workflow that starts with a user-submitted comment and ends with an investigation record.
 
-### Application Screenshots
+1. **Comment Input:** A user submits a comment through the Streamlit dashboard.
+2. **API Request:** The dashboard sends the comment to the FastAPI backend.
+3. **Text Processing:** The input text is converted into numerical features using TF-IDF.
+4. **Machine Learning Prediction:** The trained classification model predicts the comment category.
+5. **Risk Assessment:** The system calculates a risk score and assigns a risk level.
+6. **Anomaly Detection:** Isolation Forest helps identify unusual patterns in the data.
+7. **Database Storage:** The analysis result is stored in the SQLite database as an investigation case.
+8. **Dashboard Display:** The results are displayed in the Streamlit dashboard, where users can review cases, update their status and add analyst notes.
 
-## Project Screenshots
+### Architecture Overview
 
-### Dashboard Overview
-![Dashboard Overview](screenshots/dashboard_overview.png)
+The main components of the application are:
 
-### Risk Level Distribution
-![Risk Analysis](screenshots/risk_analysis.png)
+- **Streamlit:** User interface for comment analysis and investigation management.
+- **FastAPI:** Handles requests and connects the dashboard with the machine learning model.
+- **Machine Learning Model:** Classifies comments and supports risk assessment.
+- **Isolation Forest:** Identifies unusual patterns.
+- **SQLite:** Stores investigation cases and analyst notes.
+- **Plotly:** Displays visual summaries and charts.
 
-### Live Comment Analysis
-![Live Comment Analysis](screenshots/live_comment_analysis.png)
+## 5. Machine Learning & Risk Scoring
 
-### Investigation Management
-![Investigation Management](screenshots/investigation_management.png)
+### Text Classification
 
-### FastAPI Documentation
-![API Documentation](screenshots/api_documentation.png)
+The project uses TF-IDF (Term Frequency–Inverse Document Frequency) to convert comment text into numerical features that machine learning models can process.
 
-## 3. Technologies Used
+I experimented with two classification algorithms:
 
-| Technology       | Purpose                                  |
-|------------------|------------------------------------------|
-| Python           | Main programming language               |
-| Pandas and NumPy | Data processing and numerical analysis  |
-| NLTK             | Natural Language Processing              |
-| TF-IDF           | Text feature extraction                  |
-| Scikit-learn     | Machine learning and model training      |
-| Isolation Forest | Anomaly detection                        |
-| FastAPI          | Backend API development                  |
-| Streamlit        | Interactive dashboard development        |
-| Plotly           | Data visualisation                       |
-| SQLite           | Investigation case storage               |
-| Pytest           | Unit and integration testing             |
-| Swagger UI       | API testing and documentation            |
+- **Logistic Regression**
+- **Multinomial Naive Bayes**
 
-## 4.Key Features
+The trained model predicts one of four categories for each comment:
 
-Comment Classification     - Classifies comments into Normal, Scam, Spam and Harmful categories.
-Risk Scoring               - Assigns a numerical risk score and a risk level to each analysed comment.
-Anomaly Detection          - Uses Isolation Forest to identify unusual patterns in the data.
-Investigation Dashboard    - Displays analysis results, risk summaries and investigation records.
-REST API                   - Provides comment analysis through FastAPI.
-Case Management            - Stores investigation cases in SQLite and supports status updates.
-Analyst Notes              - Allows investigation notes to be added and retrieved for individual cases.
-Model Evaluation           - Measures model performance using accuracy, precision, recall and F1 score.
-Testing                    -  Includes unit tests, integration checks, performance testing and API input validation.
+- Normal
+- Spam
+- Scam
+- Harmful
 
-## 5.System Architecture
+### Risk Scoring
 
-The application follows a simple workflow. A comment is processed by the machine learning pipeline, classified into a category and assigned a risk score.
+After classification, the system assigns a risk score based on the predicted category.
 
-The FastAPI backend handles comment analysis and investigation-related operations. SQLite stores investigation records and analyst notes, while the Streamlit dashboard provides an interface to view results and manage cases.
+| Category | Risk Weight |
+|---|---:|
+| Normal | 0 |
+| Spam | 40 |
+| Scam | 80 |
+| Harmful | 100 |
 
-### Workflow
+The system uses the following thresholds to assign risk levels:
 
-1. Input: A user submits a comment for analysis.
-2. Text Processing: The text is converted into numerical features using the TF-IDF vectorizer.
-3. Classification: The trained machine learning model predicts the comment category.
-4. Risk Assessment: The system calculates a risk score and assigns a risk level.
-5. API Response: FastAPI returns the analysis results.
-6. Case Storage: Investigation records and analyst notes are stored in SQLite.
-7. Dashboard: Streamlit displays the results and provides investigation management features.
+| Risk Score | Risk Level |
+|---|---|
+| Below 20 | Low |
+| 20–49 | Medium |
+| 50–79 | High |
+| 80–100 | Critical |
 
-## 6.Installation and Setup
+These scores help prioritise comments for further investigation. They are rule-based risk weights, not probabilities that a comment is harmful.
 
-1. Clone the Repository
+## 6. Anomaly Detection & Generative AI
 
-git clone https://github.com/bijitha-13/AI_Trust_Safety_Project.git
+### Anomaly Detection
 
-2. Open the Project Folder
+The project uses the Isolation Forest algorithm to identify unusual patterns in the comment data.
 
-cd AI_Trust_Safety_Project
+It helps highlight comments that differ from typical patterns and may need further review.
 
-3. Create a Virtual Environment
+Anomaly detection is used as an additional analysis step alongside text classification and risk scoring.
 
-python -m venv .venv
+### Generative AI Investigation Workflow
 
-4. Activate the Virtual Environment
+I also explored how Generative AI can support Trust & Safety investigations.
 
-For Windows PowerShell:
+The workflow uses prompt engineering to prepare investigation prompts based on comment analysis results.
 
-.venv\Scripts\Activate.ps1
+A mock AI response workflow was implemented to generate investigation summaries and recommendations.
 
-5. Install Dependencies
+This demonstrates how AI-generated insights could help analysts understand suspicious content and review cases more efficiently.
 
-pip install -r requirements.txt
+**Note:** The current project uses a mock AI response workflow. A live OpenAI API integration is not currently active.
 
-6. Run the Application
+## 7. Database & Investigation Management
 
-Follow the instructions in the next section to start the API and dashboard.
+The project uses SQLite to store comment analysis results and manage investigation cases.
 
-## 7.Running the API and Dashboard
+Each investigation record contains information such as:
 
-The project uses FastAPI for backend operations and Streamlit for the dashboard.
-
-1. Start the FastAPI Backend
-
-Open the first terminal, activate the virtual environment and run:
-
-uvicorn src.api:app --reload
-
-The API will be available at:
-
-http://127.0.0.1:8000
-
-2. Open API Documentation
-
-To explore and test the API endpoints, open:
-
-http://127.0.0.1:8000/docs
-
-3. Start the Streamlit Dashboard
-
-Open a second terminal, activate the same virtual environment and run:
-streamlit run src/trust_safety_dashboard.py
-
-The dashboard will open in your browser, usually at:
-http://localhost:8501
-
-## 8.API Endpoints and Example Request
-
-The FastAPI backend provides endpoints for comment analysis and investigation case management.
-
-### Main API Endpoints
-
-| Method | Endpoint                              | Purpose                                      |
-|--------|---------------------------------------|----------------------------------------------|
-| POST   | `/analyze`                            | Analyse a comment and return its predicted category and risk score |
-| GET    | `/investigations`                     | Retrieve investigation records              |
-| GET    | `/investigations/{case_id}`           | Retrieve a specific investigation case      |
-| PUT    | `/investigations/{case_id}/status`    | Update an investigation case status         |
-| POST   | `/investigations/notes`               | Add an analyst note                         |
-| GET    | `/investigations/{case_id}/notes`     | Retrieve notes for a case                   |
-| GET    | `/investigations/status/{status}`     | Filter cases by status                      |
-| GET    | `/risk/{risk_level}`                  | Retrieve cases by risk level                |
-| GET    | `/investigations/search`              | Search investigation records                |
-| GET    | `/investigations/sort-by-risk`        | Sort cases by risk score                    |
-| GET    | `/investigations/page`                | Retrieve paginated investigation records    |
-
-Example: Analyse a Comment
-
-*Request*
-POST /analyze
-
-*Request Body*
-{
-  "comment": "You won a free smartphone today. Click here to claim your prize."
-}
-
-*Example Response*
-{
-  "case_id": 4,
-  "predicted_category": "Scam",
-  "risk_score": 69.71,
-  "risk_level": "High"
-}
-
-The response values above are an example. Actual predictions and risk scores depend on the input and model output.
-
-You can test these endpoints using Swagger UI at http://127.0.0.1:8000/docs 
-
-## 9.Machine Learning Workflow
-
-The machine learning pipeline is responsible for classifying comments into four categories: Normal, Scam, Spam and Harmful.
-
-### 1. Data Collection
-Created a dataset containing comments labelled as Normal, Scam, Spam and Harmful.
-
-### 2. Data Preprocessing
-Cleaned and prepared the comment data before using it for model training.
-
-### 3. Feature Extraction
-Used TF-IDF (Term Frequency–Inverse Document Frequency) to convert text into numerical features that the machine learning model can process.
-
-### 4. Model Training
-Trained machine learning classification models using Scikit-learn to identify patterns in the labelled comments.
-
-### 5. Prediction
-The trained model analyses new comments and predicts their categories.
-
-### 6. Model Saving
-Saved the trained model and TF-IDF vectorizer using Joblib so they can be loaded later by the application.
-
-## 10.Risk Scoring Methodology
-
-After classifying a comment, the system assigns a numerical risk score based on its predicted category.
-
-Each category has a predefined risk weight:
-
-| Predicted Category | Risk Weight |
-|--------------------|-------------|
-| Normal             | 0           |
-| Spam               | 40          |
-| Scam               | 80          |
-| Harmful            | 100         |
-
-The predicted category is used to calculate the risk score. The system then assigns a risk level based on the resulting score.
-
-### Risk Levels
-
-| Risk Score      | Risk Level |
-|-----------------|------------|
-| Below 20        | Low        |
-| 20 to below 50  | Medium     |
-| 50 to below 80  | High       |
-| 80 to 100       | Critical   |
-
-### Purpose
-
-Risk scoring helps prioritise comments for review. Comments with higher risk scores can be reviewed before lower-risk comments, making investigation easier to manage.
-
-## 11.Anomaly Detection
-
-The project uses the Isolation Forest algorithm from Scikit-learn to identify unusual patterns in the comment dataset.
-
-Isolation Forest is an unsupervised machine learning algorithm. It works by isolating data points that behave differently from the majority of the dataset.
-
-In this project, the algorithm is used to explore unusual comment patterns and support the analysis process.
-
-### How It Works
-
-1. Comment data is prepared for analysis.
-2. The data is converted into numerical features.
-3. Isolation Forest analyses the features and identifies unusual data points.
-4. The results help highlight comments that may need further review.
-
-Anomaly detection is used as an additional analysis technique alongside the main comment classification model.
-
-## 12.Generative AI Integration
-
-I explored how Generative AI can support the investigation of suspicious comments by providing additional context about potential risks.
-
-### Prompt Engineering
-
-Created an investigation prompt that uses the analysed comment and its predicted category to request a structured explanation.
-
-### AI Investigation Workflow
-
-The project includes a mock AI response workflow to demonstrate how investigation results can be organised and stored.
-
-The workflow includes:
-
-1. Taking a suspicious comment as input.
-2. Preparing an investigation prompt.
-3. Generating a structured mock investigation response.
-4. Recording the investigation result for review.
-
-### Future Improvement
-
-Live integration with the OpenAI API can be added to generate investigation summaries and provide additional context for analysts.
-
-## 13.Database and Investigation Management
-
-The project uses SQLite to store comment analysis results and maintain investigation records.
-
-Each investigation case contains information such as the original comment, predicted category, risk score, risk level and case status.
+- Case ID
+- Original comment
+- Predicted category
+- Risk score
+- Risk level
+- Investigation status
 
 ### Case Management
 
-The application supports the following operations:
+The application provides features to:
 
-- **View Cases:** Retrieve stored investigation records.
-- **Search Cases:** Find investigation records using keywords.
-- **Filter Cases:** Filter records by risk level or case status.
-- **Sort Cases:** Arrange investigation records based on risk score.
-- **Pagination:** Retrieve records in smaller groups.
-- **Update Status:** Change a case status to Open, Under Review or Closed.
+- View stored investigation records.
+- Search cases using keywords.
+- Filter cases by risk level and status.
+- Sort cases based on risk scores.
+- Retrieve records using pagination.
+- Update investigation status to Open, Under Review or Closed.
+- Add and view analyst notes for individual cases.
 
-### Analyst Notes
+### Database Operations
 
-Analysts can add notes to individual investigation cases and retrieve previously recorded notes.
+I used Python's SQLite integration to perform database operations, including:
 
-These notes help maintain investigation details and document the review process.
+- Creating and storing investigation records.
+- Retrieving data using SQL queries.
+- Joining investigation records with analyst notes.
+- Updating case statuses.
+- Using transactions and rollback.
+- Preventing SQL injection through parameterised queries.
 
-### Database
+These features make it easier to organise investigation records and maintain basic case history.
 
-SQLite is used for persistent storage, while FastAPI provides endpoints to access and manage the investigation records.
+## 8. Installation & Running the Application
 
-## 14.Project Structure
+### Prerequisites
 
-The project is organised into separate folders for the application code, datasets, database, and testing.
+Make sure you have the following installed:
+
+- Python 3.x
+- Git
+- Visual Studio Code (recommended)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/bijitha-13/AI_Trust_Safety_Project.git
+cd AI_Trust_Safety_Project
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the Virtual Environment
+
+**Windows PowerShell:**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Start the FastAPI Backend
+
+Open a terminal and run:
+
+```bash
+uvicorn src.api:app --reload
+```
+
+API documentation: http://127.0.0.1:8000/docs
+
+### 6. Start the Streamlit Dashboard
+
+Open a second terminal, activate the virtual environment and run:
+
+```bash
+streamlit run src/trust_safety_dashboard.py
+```
+
+Dashboard URL: http://localhost:8501
+
+## 9. API Endpoints
+
+The project uses FastAPI to expose endpoints for comment analysis and investigation case management.
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/analyze` | Analyse a comment and return its predicted category and risk score |
+| GET | `/investigations` | Retrieve all investigation cases |
+| GET | `/investigations/{case_id}` | Retrieve a specific investigation case |
+| PUT | `/investigations/{case_id}/status` | Update an investigation case status |
+| POST | `/investigations/notes` | Add an analyst note |
+| GET | `/investigations/{case_id}/notes` | Retrieve notes for a specific case |
+| GET | `/investigations/status/{status}` | Filter cases by investigation status |
+| GET | `/risk/{risk_level}` | Retrieve cases by risk level |
+| GET | `/search` | Search investigation cases |
+| GET | `/sort-by-risk` | Sort cases by risk score |
+| GET | `/page` | Retrieve cases using pagination |
+
+### Example API Request
+
+**Endpoint:** `POST /analyze`
+
+```json
+{
+  "comment": "You won a free smartphone today. Click here to claim your prize!"
+}
+```
+
+The API returns the predicted category, risk score, risk level and investigation case details.
+
+### API Documentation
+
+FastAPI provides interactive API documentation through Swagger UI.
+
+Run the backend and open:
+
+http://127.0.0.1:8000/docs
+
+## 10. Screenshots
+
+The following screenshots provide an overview of the application and demonstrate its main functionalities.
+
+### Dashboard Overview
+
+The dashboard displays the overall investigation statistics, risk distribution and visual summaries of analysed comments.
+
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+### Risk Analysis
+
+This section provides a visual representation of the different risk levels assigned to analysed comments, helping identify cases that require attention.
+
+![Risk Analysis](screenshots/risk_analysis.png)
+
+### Live Comment Analysis
+
+Users can submit comments for analysis and view the predicted category, risk score and risk level generated by the application.
+
+![Live Comment Analysis](screenshots/live_comment_analysis.png)
+
+### Investigation Management
+
+This interface allows users to review stored investigation cases, search and filter records, update case statuses and manage analyst notes.
+
+![Investigation Management](screenshots/investigation_management.png)
+
+### FastAPI Documentation
+
+The Swagger UI provides interactive documentation for the backend API, allowing users to explore and test the available endpoints.
+
+![FastAPI Documentation](screenshots/api_documentation.png)
+
+## 11. Testing, Limitations & Future Improvements
+
+### Testing
+
+I tested the application to verify that its main components work as expected.
+
+The testing included:
+
+- Testing comment classification through the machine learning model.
+- Checking risk score and risk level assignments.
+- Testing anomaly detection using Isolation Forest.
+- Verifying API endpoints through FastAPI Swagger UI.
+- Testing database operations, including inserting, retrieving and updating investigation records.
+- Checking investigation status updates and analyst note functionality.
+- Testing search, filtering, sorting and pagination.
+- Verifying SQL injection prevention using parameterised queries.
+
+### Limitations
+
+- The machine learning model was developed using a limited dataset.
+- Classification results may vary depending on the quality and variety of input text.
+- Risk scores are based on predefined category weights and do not represent actual probabilities.
+- The Generative AI workflow currently uses mock responses rather than a live LLM integration.
+- The application currently runs locally and is not deployed to a public hosting environment.
+
+### Future Improvements
+
+- Expand the dataset with more diverse real-world examples.
+- Improve model performance through further training and evaluation.
+- Integrate a live Large Language Model (LLM) for investigation assistance.
+- Add user authentication and role-based access control.
+- Deploy the application to a cloud environment.
+- Improve investigation reporting and case management features.
+
+## 12. Project Structure & Author
+
+### Project Structure
+
+The following is a simplified view of the main project files and folders.
 
 ```text
 AI_Trust_Safety_Project/
 │
 ├── data/
+│   ├── comments.csv
 │   ├── cleaned_comments.csv
+│   ├── risk_scoring_results.csv
 │   ├── trained_model.pkl
 │   └── tfidf_vectorizer.pkl
 │
 ├── database/
-│   └── trust_safety.db
+│
+├── screenshots/
+│   ├── api_documentation.png
+│   ├── dashboard_overview.png
+│   ├── investigation_management.png
+│   ├── live_comment_analysis.png
+│   └── risk_analysis.png
 │
 ├── src/
 │   ├── api.py
 │   └── trust_safety_dashboard.py
 │
 ├── tests/
-│   └── test_performance.py
 │
-├── .env
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
 
-Each folder has a specific role:
+### Author
 
-- `data/` – Stores the dataset and saved machine learning model files.
-- `database/` – Contains the SQLite database.
-- `src/` – Contains the FastAPI backend and Streamlit dashboard.
-- `tests/` – Contains testing scripts.
-- `README.md` – Provides project documentation.
+**Bijitha P B**
 
-## 15.Testing and Model Evaluation
+Cybersecurity Professional | Interested in AI Security, Trust & Safety and Cloud Security.
 
-Testing was carried out to check the behaviour of the machine learning pipeline, API endpoints and application performance.
-
-### 1. API Testing
-
-Used Swagger UI to test API endpoints, submit comments and verify responses.
-
-### 2. Input Validation
-
-Tested invalid inputs, including incorrect data types, to check whether the API handles invalid requests correctly.
-
-### 3. Database Testing
-
-Tested investigation retrieval, case status updates, analyst notes, search and filtering operations.
-
-### 4. Performance Testing
-
-Tested the prediction pipeline using 100 comments to measure execution time.
-
-### 5. Error Handling
-
-Checked how the application responds to invalid requests and database errors.
-
-These tests helped identify and fix issues during development.
-
-## 16.Limitations and Future Improvements
-
-### Current Limitations
-
-- The classification model is trained on a limited dataset, so its predictions may not generalise to all types of online content.
-- Risk scores are based on predefined category weights and do not represent the actual probability of harmful activity.
-- The Generative AI investigation workflow currently uses mock responses rather than a live OpenAI API integration.
-- The application currently runs locally and has not been deployed as a public service.
-- Anomaly detection can identify unusual patterns, but those patterns still require further investigation.
-
-### Future Improvements
-
-- Expand the dataset with more diverse and real-world examples.
-- Improve model performance through further training and evaluation.
-- Integrate a live Large Language Model (LLM) for investigation summaries.
-- Add user authentication and role-based access control.
-- Deploy the application to a cloud environment.
-- Improve risk scoring using additional context and model outputs.
-
-## 17.Project Scope and Disclaimer
-
-This project was developed as a learning and portfolio project to explore how machine learning, risk scoring and investigation workflows can support Trust & Safety operations.
-
-It demonstrates a basic approach to classifying potentially unsafe comments, identifying unusual patterns and organising investigation records.
-
-The application is intended for educational and demonstration purposes. Its predictions and risk scores should not be treated as final decisions or as a replacement for human review.
-
-The project is not a production-ready content moderation or threat detection system.
-
-## 18.Contributing
-
-Contributions and suggestions are welcome.
-
-If you would like to improve this project:
-
-1. Fork the repository.
-2. Create a new branch for your changes.
-3. Make your changes and test them.
-4. Commit and push your changes.
-5. Open a pull request describing your contribution.
-
-Suggestions for improving the machine learning pipeline, API, dashboard and investigation workflow are welcome.
-
-## 19.Author
-
-Bijitha P B
-
-Cybersecurity Analyst | AI Security Enthusiast
-
-Interested in Cloud Security, AI Security, Trust & Safety and Data Protection.
-
-- GitHub  : (https://github.com/bijitha-13)
-- LinkedIn: (https://www.linkedin.com/in/bijithapb/)
+- **GitHub:** [bijitha-13](https://github.com/bijitha-13)
+- **LinkedIn:** [View LinkedIn Profile](https://www.linkedin.com/in/bijithapb/)

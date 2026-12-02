@@ -12,40 +12,41 @@ To make the results easier to review, I integrated the machine learning model wi
 
 ## 2.Badges, Live Demo & Screenshots
 
-### Technology Badges
+## Project Badges
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)
-![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-scikit--learn-orange)
+![FastAPI](https://img.shields.io/badge/API-FastAPI-green)
 ![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-red)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
+![GitHub](https://img.shields.io/badge/Version%20Control-GitHub-black)
 
 ### Live Demo
 
-The application currently runs locally. A public demo will be added after deployment.
+The application currently runs locally.
+
+- FastAPI API: http://127.0.0.1:8000
+- API Documentation: http://127.0.0.1:8000/docs
+- Streamlit Dashboard: http://localhost:8501
 
 ### Application Screenshots
 
-**Main Dashboard**
+## Project Screenshots
 
-![Main Dashboard](screenshots/dashboard.png)
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.png)
 
-**Comment Analysis**
+### Risk Level Distribution
+![Risk Analysis](screenshots/risk_analysis.png)
 
-![Comment Analysis](screenshots/comment_analysis.png)
+### Live Comment Analysis
+![Live Comment Analysis](screenshots/live_comment_analysis.png)
 
-**API Documentation**
-
-![API Documentation](screenshots/api_documentation.png)
-
-**Investigation Management**
-
+### Investigation Management
 ![Investigation Management](screenshots/investigation_management.png)
 
-**Risk Analysis**
-
-![Risk Analysis](screenshots/risk_scoring.png)
-
+### FastAPI Documentation
+![API Documentation](screenshots/api_documentation.png)
 
 ## 3.Technologies Used
 
@@ -96,7 +97,7 @@ The FastAPI backend handles comment analysis and investigation-related operation
 
 1. Clone the Repository
 
-git clone <your-github-repository-url>
+git clone https://github.com/bijitha-13/AI_Trust_Safety_Project.git
 
 2. Open the Project Folder
 

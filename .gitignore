@@ -11,3 +11,6 @@ __pycache__/
 .vscode/
 
 database/*.db
+*.log
+.env.*
+!.env.example

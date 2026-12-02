@@ -152,21 +152,21 @@ http://localhost:8501
 
 The FastAPI backend provides endpoints for comment analysis and investigation case management.
 
-Main API Endpoints
+### Main API Endpoints
 
-| Method       | Endpoint                           |  Purpose |
-
-| POST|        /analyze                             | Analyse a comment and return its predicted category and risk score |
-| GET |        /investigations                      | Retrieve investigation records |
-| GET |        /investigations/{case_id}            | Retrieve a specific investigation case |
-| PUT |        /investigations/{case_id}/status     | Update an investigation case status |
-| POST|        /investigations/notes                | Add an analyst note |
-| GET |        /investigations/{case_id}/notes      | Retrieve notes for a case |
-| GET |        /investigations/status/{status}      | Filter cases by status |
-| GET |        /risk/{risk_level}                   | Retrieve cases by risk level |
-| GET |        /investigations/search               | Search investigation records |
-| GET |        /investigations/sort-by-risk         | Sort cases by risk score |
-| GET |        /investigations/page                 | Retrieve paginated investigation records |
+| Method | Endpoint                              | Purpose                                      |
+|--------|---------------------------------------|----------------------------------------------|
+| POST   | `/analyze`                            | Analyse a comment and return its predicted category and risk score |
+| GET    | `/investigations`                     | Retrieve investigation records              |
+| GET    | `/investigations/{case_id}`           | Retrieve a specific investigation case      |
+| PUT    | `/investigations/{case_id}/status`    | Update an investigation case status         |
+| POST   | `/investigations/notes`               | Add an analyst note                         |
+| GET    | `/investigations/{case_id}/notes`     | Retrieve notes for a case                   |
+| GET    | `/investigations/status/{status}`     | Filter cases by status                      |
+| GET    | `/risk/{risk_level}`                  | Retrieve cases by risk level                |
+| GET    | `/investigations/search`              | Search investigation records                |
+| GET    | `/investigations/sort-by-risk`        | Sort cases by risk score                    |
+| GET    | `/investigations/page`                | Retrieve paginated investigation records    |
 
 Example: Analyse a Comment
 
@@ -219,22 +219,22 @@ After classifying a comment, the system assigns a numerical risk score based on 
 Each category has a predefined risk weight:
 
 | Predicted Category | Risk Weight |
-
-| Normal             | 0 |
-| Spam               | 40 |
-| Scam               | 80 |
-| Harmful            | 100 |
+|--------------------|-------------|
+| Normal             | 0           |
+| Spam               | 40          |
+| Scam               | 80          |
+| Harmful            | 100         |
 
 The predicted category is used to calculate the risk score. The system then assigns a risk level based on the resulting score.
 
 ### Risk Levels
- 
-| Risk Score     | Risk Level |
 
-| Below 20       | Low |
-| 20 to below 50 | Medium |
-| 50 to below 80 | High |
-| 80 to 100      | Critical |
+| Risk Score      | Risk Level |
+|-----------------|------------|
+| Below 20        | Low        |
+| 20 to below 50  | Medium     |
+| 50 to below 80  | High       |
+| 80 to 100       | Critical   |
 
 ### Purpose
 

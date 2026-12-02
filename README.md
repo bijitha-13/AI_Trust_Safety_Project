@@ -48,22 +48,22 @@ The application currently runs locally.
 ### FastAPI Documentation
 ![API Documentation](screenshots/api_documentation.png)
 
-## 3.Technologies Used
+## 3. Technologies Used
 
-| Technology        |  Purpose                            |
-
-| Python            | Main programming language           |
-| Pandas and NumPy  | Data processing and analysis        |
-| Scikit-learn      | Machine learning and model training |
-| NLTK              | Natural Language Processing         |
-| TF-IDF            | Text feature extraction             |
-| Isolation Forest  | Anomaly detection                   |
-| FastAPI           | Backend API development             |
-| Streamlit         | Interactive dashboard               |
-| Plotly            | Data visualisation                  |
-| SQLite            | Investigation case storage          |
-| Pytest            | Unit testing                        |
-| Swagger UI        | API testing and documentation       |
+| Technology       | Purpose                                  |
+|------------------|------------------------------------------|
+| Python           | Main programming language               |
+| Pandas and NumPy | Data processing and numerical analysis  |
+| NLTK             | Natural Language Processing              |
+| TF-IDF           | Text feature extraction                  |
+| Scikit-learn     | Machine learning and model training      |
+| Isolation Forest | Anomaly detection                        |
+| FastAPI          | Backend API development                  |
+| Streamlit        | Interactive dashboard development        |
+| Plotly           | Data visualisation                       |
+| SQLite           | Investigation case storage               |
+| Pytest           | Unit and integration testing             |
+| Swagger UI       | API testing and documentation            |
 
 ## 4.Key Features
 
